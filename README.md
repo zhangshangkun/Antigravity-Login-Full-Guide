@@ -260,6 +260,10 @@ Antigravity Tools https://github.com/lbjlaq/Antigravity-Manager/releases
 
 添加 QQ 联系，交流 Google / Antigravity 登录问题与账号服务。
 
+**QQ 群号：`1126704721`**
+
+扫码或搜索群号即可加入，咨询下单、查询订单、售后问题。
+
 ---
 
 ## 🛒 链动小铺
