@@ -252,7 +252,7 @@ Antigravity Tools https://github.com/lbjlaq/Antigravity-Manager/releases
 
 ![微信群二维码](./images/wechat-group-qr.png)
 
-> 微信群「AI 订阅群2」，二维码 7 天内（12 月 15 日前）有效；若过期，可联系客服获取最新入群二维码。
+> 微信群「落岑 AI-订阅售后 2 群」，二维码 7 天内有效；若过期，可加 QQ 群 `1126704721` 或联系客服获取最新入群二维码。
 
 ### 💬 QQ
 
