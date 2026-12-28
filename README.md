@@ -252,7 +252,7 @@ Antigravity Tools https://github.com/lbjlaq/Antigravity-Manager/releases
 
 ![微信群二维码](./images/wechat-group-qr.png)
 
-> 微信群「落岑 AI-订阅售后 2 群」，二维码 7 天内有效；若过期，可加 QQ 群 `1126704721` 或联系客服获取最新入群二维码。
+> 微信群「落岑 AI-订阅售后 2 群」，二维码 7 天内有效；若过期，可加 QQ 群 `661406492` 或联系客服获取最新入群二维码。
 
 ### 💬 QQ
 
@@ -260,7 +260,7 @@ Antigravity Tools https://github.com/lbjlaq/Antigravity-Manager/releases
 
 添加 QQ 联系，交流 Google / Antigravity 登录问题与账号服务。
 
-**QQ 群号：`1126704721`**
+**QQ 群号：`661406492`**
 
 扫码或搜索群号即可加入，咨询下单、查询订单、售后问题。
 
