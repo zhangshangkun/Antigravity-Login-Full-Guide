@@ -264,6 +264,12 @@ Antigravity Tools https://github.com/lbjlaq/Antigravity-Manager/releases
 
 扫码或搜索群号即可加入，咨询下单、查询订单、售后问题。
 
+### 💬 微信号
+
+**微信号：`Zhangsk0926`**
+
+添加微信可咨询下单、查询订单、售后问题（微信群二维码过期时也可先加微信）。
+
 ---
 
 ## 🛒 链动小铺
